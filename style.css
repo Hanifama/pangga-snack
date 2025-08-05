@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap");
+
+:root {
+  --red-color: #e43133;
+  --skyblue-color: #6ecaf6;
+  --lime-color: #b2dc75;
+  --pink-color: #ffc5c6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Chivo", Arial, sans-serif;
+}
+
+body * {
+  transition: all 0.3s ease;
+}
+
+section {
+  overflow: hidden;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: #00000050;
+  width: 3rem !important;
+  height: 3rem !important;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  transform: scale(1);
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  transform: scale(1.1);
+}
+
+.swiper-button-prev {
+  left: 3rem !important;
+}
+
+.swiper-button-next {
+  right: 3rem !important;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px !important;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 2rem !important;
+    height: 2rem !important;
+  }
+
+  .swiper-button-prev {
+    left: 1rem !important;
+  }
+
+  .swiper-button-next {
+    right: 1rem !important;
+  }
+
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 10px !important;
+  }
+}
+
+#locations .swiper-button-prev {
+  top: -0.75rem !important;
+  left: calc(50% - 8rem) !important;
+}
+
+#locations .swiper-button-next {
+  top: -0.75rem !important;
+  right: calc(50% - 8rem) !important;
+}
+
+#locations .swiper-button-next,
+#locations .swiper-button-prev {
+  background-color: white !important;
+  width: 1.75rem !important;
+  height: 1.75rem !important;
+}
+
+#locations .swiper-button-prev::after,
+#locations .swiper-button-next::after {
+  font-size: 12px !important;
+  font-weight: 900 !important;
+  color: var(--red-color);
+}
+
+#locations .swiper-pagination-bullet-active {
+  background-color: white !important;
+}
