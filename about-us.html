@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Pangga Snack</title>
+
+    <link rel="icon" type="image/png" href="/assets/logo/logo.png" />
+
+    <meta name="description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta name="keywords" content="Pangga Snack, fruit chips, healthy snacks, Indonesian snacks, natural snacks, vacuum fried, certified snacks" />
+    <meta name="author" content="Pangga Snack" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://panggasnack.com/" />
+    <meta property="og:title" content="Panggasnack" />
+    <meta property="og:description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta property="og:image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://panggasnack.com/" />
+    <meta name="twitter:title" content="Panggasnack" />
+    <meta name="twitter:description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta name="twitter:image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <!-- Google / Schema.org -->
+    <meta itemprop="name" content="Panggasnack" />
+    <meta itemprop="description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta itemprop="image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- AOS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Swipper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Font Awesome Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <!-- Top Navigation Start -->
+    <nav class="sticky top-0 w-full bg-white/70 z-10 backdrop-blur-md">
+      <div class="container mx-auto">
+        <div class="flex flex-row items-center justify-between px-3 md:px-6 py-1 md:py-3">
+          <a href="/index.html">
+            <img src="/assets/logo/logo.png" alt="logo" class="h-16 objwct-contain" />
+          </a>
+          <!-- Desktop Version Navigation Start -->
+          <div class="hidden md:flex flex-row items-center gap-8">
+            <a href="/index.html" class="text-gray-700 hover:text-gray-900">Home</a>
+            <a href="/products.html" class="text-gray-700 hover:text-gray-900">Products</a>
+            <a href="/blog.html" class="text-gray-700 hover:text-gray-900">News & Blog</a>
+            <a href="/about-us.html" class="text-gray-700 hover:text-gray-900">About us</a>
+            <a href="/contact-us.html" class="text-gray-700 hover:text-gray-900">Contact us</a>
+          </div>
+          <div class="hidden md:flex flex-row items-center gap-4">
+            <button class="border border-[var(--red-color)] rounded-lg p-2 flex flex-row items-center justify-between gap-14 cursor-pointer">
+              <div class="text-[var(--red-color)]/40 text-sm">Search</div>
+              <i class="fa-solid fa-magnifying-glass text-[var(--red-color)]"></i>
+            </button>
+            <div class="bg-[var(--red-color)] pr-3 rounded-lg">
+              <select class="bg-[var(--red-color)] text-white outline-none text-sm p-2.5 rounded-lg cursor-pointer">
+                <option value="en">EN</option>
+              </select>
+            </div>
+          </div>
+          <!-- Desktop Version Navigation End -->
+
+          <!-- Mobile Version Navigation Start -->
+          <button data-target="sidebar" class="md:hidden flex flex-row items-center justify-center gap-2 bg-[var(--red-color)] text-white rounded-md w-12 h-12 active:bg-[var(--red-color)]/80 cursor-pointer">
+            <i class="fa-solid fa-bars text-xl"></i>
+            <span class="sr-only">Menu</span>
+          </button>
+          <!-- Sidebar -->
+          <div id="sidebar" class="md:hidden fixed top-0 -right-100 w-3/4 h-400 bg-[var(--red-color)] shadow shadow-lg z-20">
+            <div id="btn-close-sidebar" class="mt-4 mx-auto flex flex-row items-center justify-end p-4">
+              <i class="fa-solid fa-xmark text-white text-2xl"></i>
+            </div>
+            <div class="flex flex-col gap-4 pl-6">
+              <a href="/index.html" class="text-white">Home</a>
+              <a href="/products.html" class="text-white">Products</a>
+              <a href="/blog.html" class="text-white">News & Blog</a>
+              <a href="/about-us.html" class="text-white px-6 py-3 bg-white/30 rounded-l-md">About us</a>
+              <a href="/contact-us.html" class="text-white">Contact us</a>
+            </div>
+          </div>
+          <!-- Mobile Version Navigation End -->
+        </div>
+      </div>
+    </nav>
+    <!-- Top Navigation End -->
+
+    <!-- Banner Section Start -->
+    <section>
+      <div class="relative">
+        <div class="bg-[url(/assets/images/about-us-banner.png)] py-32 text-center">
+          <span class="font-semibold text-4xl text-white">About Us</span>
+        </div>
+      </div>
+    </section>
+    <!-- Banner Section End -->
+
+    <!-- Profile Information Start -->
+    <section class="bg-white">
+      <div class="container mx-auto px-6 py-12 md:py-24">
+        <div class="grid grid-cols-3 gap-8">
+          <img data-aos="fade-right" src="/assets/images/about-profile.png" class="w-full h-auto rounded-xl" />
+          <div class="col-span-2">
+            <h1 data-aos="fade-up" class="mb-6 font-bold text-black text-2xl md:text-4xl text-center md:text-start">Pangga Snack Profile</h1>
+            <div data-aos="fade-up" data-aos-delay="200">
+              <p class="mb-3">By fostering nine micro-businesses, Pangga helped elevate these ventures to new heights, successfully penetrating the modern market in West Java. Encouraged by the positive response from our initial customers, we embarked on a mission to expand beyond regional boundaries. Today, we are proud to announce that Pangga Fruit Chips and Snacks are available nationwide— from Sumatra, Java, Bali, Lombok, Sulawesi, and Kalimantan to West and East Nusa Tenggara.</p>
+              <p class="mb-3">Pangga's journey began humbly in 2018, driven by a vision to support local entrepreneurs within communities in Karawang, West Java. Collaborating with passionate individuals, we provided them with the tools and resources needed to thrive in their micro-business ventures.</p>
+              <p class="mb-3">Our journey is a testament to the power of community, innovation, and a relentless pursuit of excellence. As demand for our products has grown, so too has our aspiration to bring the authentic taste of tropical fruits to the world. With an unwavering commitment to delivering exceptional products, we are excited to continue this journey and share our traditional flavors with every corner of the globe.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Profile Information End -->
+
+    <!-- Our Video Company Start -->
+    <section class="bg-[var(--skyblue-color)]">
+      <div class="container mx-auto px-6 py-12 md:py-24">
+        <h1 data-aos="fade-up" class="font-bold text-black text-2xl md:text-4xl text-center">Our Story</h1>
+        <div data-aos="fade-up" data-aos-delay="200" class="mt-15">
+          <iframe class="w-full aspect-video rounded-xl" src="https://www.youtube.com/embed/mlbch74sfG4?si=Lt5GCR9j62y2Q1sA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+    <!-- Our Video Company End -->
+
+    <!-- Our Certificate Start -->
+    <section class="bg-white">
+      <div class="container mx-auto px-6 pt-12 pb-6 md:pt-24 md:pb-6">
+        <h1 data-aos="fade-up" class="font-bold text-black text-2xl md:text-4xl text-center">Our Certificate</h1>
+        <p data-aos="fade-up" data-aos-delay="200" class="font-semibold text-black text-base md:text-lg text-center mt-6">As a leading vacuum-fried healthy snacks Pangga Snack have received various certifications from different organizations</p>
+        <div class="grid grid-cols-4 gap-6 mt-15">
+          <img data-aos="fade-up" data-aos-delay="0" src="/assets/images/certificate-1.png" class="w-full h-auto object-contain" />
+          <img data-aos="fade-up" data-aos-delay="200" src="/assets/images/certificate-2.png" class="w-full h-auto object-contain" />
+          <img data-aos="fade-up" data-aos-delay="400" src="/assets/images/certificate-3.png" class="w-full h-auto object-contain" />
+          <img data-aos="fade-up" data-aos-delay="600" src="/assets/images/certificate-4.png" class="w-full h-auto object-contain" />
+        </div>
+      </div>
+    </section>
+    <!-- Our Certificate End -->
+
+    <!-- Our Customers Section Start -->
+    <section class="bg-white">
+      <div data-aos="fade-up" class="container mx-auto px-6 py-12 md:py-24">
+        <h1 class="font-bold text-black text-2xl md:text-4xl text-center">Our Customers</h1>
+        <div id="customer-ltr" class="mt-15">
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-1.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-2.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-3.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-4.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-5.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-6.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-7.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-8.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-ltr-9.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="customer-rtl" class="mt-6">
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-1.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-2.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-3.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-4.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-5.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-6.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-7.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-8.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+              <div class="swiper-slide">
+                <img src="/assets/images/customer/cust-rtl-9.png" alt="..." class="w-18 md:w-32 h-18 md:h-32 mx-auto object-cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Our Customers Section End -->
+
+    <!-- Form Contact Us Section Start -->
+    <section>
+      <div class="grid grid-cols-1 md:grid-cols-2">
+        <div data-aos="fade-right" class="hidden md:block">
+          <img src="/assets/images/all-products.png" alt="..." class="w-full h-full object-cover" />
+        </div>
+        <div data-aos="fade-left" class="px-6 md:px-12 py-12 bg-[var(--pink-color)]">
+          <h1 class="font-bold text-black text-2xl md:text-4xl">Contact us</h1>
+          <p class="font-regular text-black text-sm md:text-lg mt-3">Contact Pangga Snack right now! Our experts will get to you as soon as possible!</p>
+          <form>
+            <divc class="grid grid-cols-1 md:grid-cols-2 mt-4 gap-3">
+              <div>
+                <label for="name" class="sr-only">Name</label>
+                <input type="text" name="name" placeholder="Name*" class="w-full bg-white p-2 border border-[var(--red-color)] rounded-sm" />
+              </div>
+              <div>
+                <label for="email" class="sr-only">Email</label>
+                <input type="email" name="email" placeholder="Email*" class="w-full bg-white p-2 border border-[var(--red-color)] rounded-sm" />
+              </div>
+              <div>
+                <label for="phone" class="sr-only">Phone</label>
+                <input type="number" name="phone" placeholder="Phone*" class="w-full bg-white p-2 border border-[var(--red-color)] rounded-sm" />
+              </div>
+              <div>
+                <label for="country" class="sr-only">Country</label>
+                <input type="text" name="country" placeholder="Country*" class="w-full bg-white p-2 border border-[var(--red-color)] rounded-sm" />
+              </div>
+              <div class="md:col-span-2">
+                <label for="notes" class="sr-only">notes</label>
+                <textarea type="text" name="notes" rows="4" placeholder="Please tell us what you need*" class="w-full bg-white p-2 border border-[var(--red-color)] rounded-sm"></textarea>
+              </div>
+              <div class="md:col-span-2">
+                <button type="submit" class="w-full bg-[var(--red-color)] text-white font-semibold text-lg py-2 px-4 rounded-sm hover:bg-[var(--red-color)]/80 cursor-pointer">Send</button>
+              </div>
+            </divc>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Form Contact Us Section End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-white">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-8 md:gap-4">
+          <div>
+            <img src="/assets/logo/logo.png" alt="..." class="w-1/3 md:w-full h-auto object-contain" />
+          </div>
+          <div>
+            <ul class="font-semibold text-sm text-[var(--red-color)]">
+              <li><a href="#" class="hover:underline">PRODUCT</a></li>
+              <li><a href="#" class="hover:underline">PRODUCT LOCATOR</a></li>
+              <li><a href="#" class="hover:underline">ABOUT US</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-2">
+            <ul class="font-semibold text-sm text-[var(--red-color)]">
+              <li><a href="#" class="hover:underline">PRIVACY POLICY</a></li>
+              <li><a href="#" class="hover:underline">TERMS OF USE</a></li>
+              <li><a href="#" class="hover:underline">CONTACT US</a></li>
+              <li><a href="#" class="hover:underline">CAREERS</a></li>
+              <li><a href="#" class="hover:underline">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-2 text-center md:text-start">
+            <p class="font-medium text-[var(--red-color)]">Get in touch with <b>panggasnack?</b></p>
+            <small class="text-[var(--red-color)]">Sign up for news on all things Panggasnack.</small>
+            <div class="flex flex-row items-center justify-center md:justify-start mt-2">
+              <input type="email" name="email" placeholder="Enter your email" class="w-1/2 rounded-l-full bg-white h-10 pl-6 border border-[var(--red-color)]" />
+              <button type="submit" class="bg-[var(--red-color)] text-white font-semibold text-base h-10 pl-4 pr-6 hover:bg-[var(--red-color)]/80 cursor-pointer rounded-r-full">Sign Up</button>
+            </div>
+            <div class="flex flex-row itemsc-center justify-center md:justify-start gap-8 mt-8 text-[var(--red-color)] text-3xl">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!--  -->
+    <!--  -->
+    <!-- Sidebar Toggle Mobile Navigation -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const sidebar = document.getElementById("sidebar");
+        const openBtn = document.querySelector('button[data-target="sidebar"]');
+        const closeBtn = document.getElementById("btn-close-sidebar");
+
+        openBtn.addEventListener("click", function () {
+          sidebar.style.right = "0";
+        });
+
+        closeBtn.addEventListener("click", function () {
+          sidebar.style.right = "-100vw";
+        });
+      });
+    </script>
+
+    <!-- Initialize AOS -->
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true,
+      });
+    </script>
+
+    <!-- Swiper Curtomer -->
+    <script>
+      const swiperCustomerLTR = new Swiper("#customer-ltr .swiper", {
+        // Optional parameters
+        slidesPerView: 5,
+        direction: "horizontal",
+        breakpoints: {
+          320: {
+            slidesPerView: 3,
+          },
+          768: {
+            slidesPerView: 4,
+          },
+          1024: {
+            slidesPerView: 5,
+          },
+        },
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+          reverseDirection: true,
+        },
+      });
+
+      const swiperCustomerRTL = new Swiper("#customer-rtl .swiper", {
+        // Optional parameters
+        slidesPerView: 5,
+        direction: "horizontal",
+        breakpoints: {
+          320: {
+            slidesPerView: 3,
+          },
+          768: {
+            slidesPerView: 4,
+          },
+          1024: {
+            slidesPerView: 5,
+          },
+        },
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+          reverseDirection: false,
+        },
+      });
+    </script>
+  </body>
+</html>

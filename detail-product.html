@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk Pangga Snack</title>
+
+    <link rel="icon" type="image/png" href="/assets/logo/logo.png" />
+
+    <meta name="description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta name="keywords" content="Pangga Snack, fruit chips, healthy snacks, Indonesian snacks, natural snacks, vacuum fried, certified snacks" />
+    <meta name="author" content="Pangga Snack" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://panggasnack.com/" />
+    <meta property="og:title" content="Panggasnack" />
+    <meta property="og:description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta property="og:image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://panggasnack.com/" />
+    <meta name="twitter:title" content="Panggasnack" />
+    <meta name="twitter:description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta name="twitter:image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <!-- Google / Schema.org -->
+    <meta itemprop="name" content="Panggasnack" />
+    <meta itemprop="description" content="Pangga Snack - Premium Indonesian fruit chips made from real, quality fruit. Discover our healthy, natural, and certified snacks." />
+    <meta itemprop="image" content="https://panggasnack.com/assets/logo/logo.png" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- AOS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Swipper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Font Awesome Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <!-- Top Navigation Start -->
+    <nav class="sticky top-0 w-full bg-white/70 z-10 backdrop-blur-md">
+      <div class="container mx-auto">
+        <div class="flex flex-row items-center justify-between px-3 md:px-6 py-1 md:py-3">
+          <a href="/index.html">
+            <img src="/assets/logo/logo.png" alt="logo" class="h-16 objwct-contain" />
+          </a>
+          <!-- Desktop Version Navigation Start -->
+          <div class="hidden md:flex flex-row items-center gap-8">
+            <a href="/index.html" class="text-gray-700 hover:text-gray-900">Home</a>
+            <a href="/products.html" class="text-gray-700 hover:text-gray-900">Products</a>
+            <a href="/blog.html" class="text-gray-700 hover:text-gray-900">News & Blog</a>
+            <a href="/about-us.html" class="text-gray-700 hover:text-gray-900">About us</a>
+            <a href="/contact-us.html" class="text-gray-700 hover:text-gray-900">Contact us</a>
+          </div>
+          <div class="hidden md:flex flex-row items-center gap-4">
+            <button class="border border-[var(--red-color)] rounded-lg p-2 flex flex-row items-center justify-between gap-14 cursor-pointer">
+              <div class="text-[var(--red-color)]/40 text-sm">Search</div>
+              <i class="fa-solid fa-magnifying-glass text-[var(--red-color)]"></i>
+            </button>
+            <div class="bg-[var(--red-color)] pr-3 rounded-lg">
+              <select class="bg-[var(--red-color)] text-white outline-none text-sm p-2.5 rounded-lg cursor-pointer">
+                <option value="en">EN</option>
+              </select>
+            </div>
+          </div>
+          <!-- Desktop Version Navigation End -->
+
+          <!-- Mobile Version Navigation Start -->
+          <button data-target="sidebar" class="md:hidden flex flex-row items-center justify-center gap-2 bg-[var(--red-color)] text-white rounded-md w-12 h-12 active:bg-[var(--red-color)]/80 cursor-pointer">
+            <i class="fa-solid fa-bars text-xl"></i>
+            <span class="sr-only">Menu</span>
+          </button>
+          <!-- Sidebar -->
+          <div id="sidebar" class="md:hidden fixed top-0 -right-100 w-3/4 h-400 bg-[var(--red-color)] shadow shadow-lg z-20">
+            <div id="btn-close-sidebar" class="mt-4 mx-auto flex flex-row items-center justify-end p-4">
+              <i class="fa-solid fa-xmark text-white text-2xl"></i>
+            </div>
+            <div class="flex flex-col gap-4 pl-6">
+              <a href="/index.html" class="text-white">Home</a>
+              <a href="/products.html" class="text-white px-6 py-3 bg-white/30 rounded-l-md">Products</a>
+              <a href="/blog.html" class="text-white">News & Blog</a>
+              <a href="/about-us.html" class="text-white">About us</a>
+              <a href="/contact-us.html" class="text-white">Contact us</a>
+            </div>
+          </div>
+          <!-- Mobile Version Navigation End -->
+        </div>
+      </div>
+    </nav>
+    <!-- Top Navigation End -->
+
+    <!-- Banner Product Start -->
+    <section>
+      <div class="relative">
+        <img src="/assets/images/product-banner.png" class="w-full h-screen md:h-auto object-cover md:object-contain object-[80%] md:object-center" />
+        <div class="absolute inset-0">
+          <div class="container mx-auto px-6 flex items-start md:items-center h-full mt-12 md:mt-0">
+            <div class="md:max-w-[60%]">
+              <h1 class="font-bold text-[var(--red-color)] text-5xl md:text-8xl text-center md:text-left">
+                natural<br />
+                fruit snack
+              </h1>
+              <p class="text-[var(--red-color)] text-sm md:text-2xl text-center md:text-left mt-4 md:mt-0">Enjoy the sensation of healthy snacks of fruit chips with 7 flavors, once tried, you will be addicted!</p>
+              <a href="#our-product" class="w-fit mx-auto md:mx-0 mt-6 bg-[var(--red-color)] rounded-full px-6 py-2 flex flex-row items-center gap-4 hover:bg-[var(--red-color)]/80 cursor-pointer hover:gap-6">
+                <div class="font-semibold text-base text-white">Let's go</div>
+                <i class="fa-solid fa-arrow-down text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Banner Product End -->
+
+    <!-- Our Product Start -->
+    <section id="our-product" class="bg-white">
+      <div data-aos="fade-up" class="container mx-auto px-6 py-12 md:py-24">
+        <h1 class="font-bold text-black text-2xl md:text-4xl text-center">Our Product</h1>
+        <p class="font-semibold text-black text-base md:text-lg text-center mt-6">All products are crafted using state-of-the-art vacuum frying techniques.</p>
+
+        <!-- Detail -->
+        <div class="flex flex-col md:flex-row items-start gap-6 mt-15">
+          <div class="flex-1">
+            <img src="/assets/images/product-1.png" class="w-full aspect-4/5 object-cover" />
+            <div class="flex flex-row items-center gap-1 mt-1">
+              <img src="/assets/images/product-1.png" class="w-[calc(33.3%-2px)] aspect-square object-cover" />
+              <img src="/assets/images/product-1.png" class="w-[calc(33.3%-2px)] aspect-square object-cover" />
+              <img src="/assets/images/product-1.png" class="w-[calc(33.3%-2px)] aspect-square object-cover" />
+            </div>
+          </div>
+          <div class="flex-3">
+            <h1 class="font-bold text-black text-2xl md:text-4xl text-start">Mango Chips</h1>
+            <h3 class="mt-2 font-medium text-black text-lg md:text-2xl text-start">Keripik Mangga</h3>
+            <div class="bg-[var(--red-color)]/20 rounded-md mt-2 px-2 w-fit">
+              <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+            </div>
+            <p class="mt-6">Mango chips with real fruit without added sugar/artificial sweeteners. Crunchy chips, preserved fruit flavor and low calories.</p>
+            <div class="grid grid-cols-4 items-start">
+              <div class="flex flex-col items-center justify-center gap-3 mt-6">
+                <img src="/assets/images/detail-product-no-sugar.png" class="w-14 md:w-24 h-14 md:h-24" />
+                <p class="font-semibold text-xs md:text-base text-black text-center">No Added Sugar</p>
+              </div>
+              <div class="flex flex-col items-center justify-center gap-3 mt-6">
+                <img src="/assets/images/detail-product-real-fruits.png" class="w-14 md:w-24 h-14 md:h-24" />
+                <p class="font-semibold text-xs md:text-base text-black text-center">100% Real Fruits</p>
+              </div>
+              <div class="flex flex-col items-center justify-center gap-3 mt-6">
+                <img src="/assets/images/detail-product-low-calories.png" class="w-14 md:w-24 h-14 md:h-24" />
+                <p class="font-semibold text-xs md:text-base text-black text-center">Low Calories</p>
+              </div>
+              <div class="flex flex-col items-center justify-center gap-3 mt-6">
+                <img src="/assets/images/detail-product-zro-guilt.png" class="w-14 md:w-24 h-14 md:h-24" />
+                <p class="font-semibold text-xs md:text-base text-black text-center">No 0% Guilt</p>
+              </div>
+            </div>
+            <hr class="mt-6" />
+            <div>
+              <h5 class="font-semibold text-xl text-black mt-3">Nutricion Facts for 78 gr:</h5>
+              <div class="flex flex-row items-center gap-12 md:gap-32 mt-3">
+                <p>Total Energy :</p>
+                <p class="font-semibold text-black">120 kkal/kcal*</p>
+              </div>
+            </div>
+            <hr class="mt-3" />
+            <div class="mt-3">
+              <table class="w-full border-separate border-spacing-y-1">
+                <thead>
+                  <tr>
+                    <th class="font-semibold text-base text-start">Nutrients</th>
+                    <th class="font-semibold text-base text-start">%AKG</th>
+                    <th class="font-semibold text-base text-start">% Daily Value</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-sm text-start">Total Fat</td>
+                    <td class="text-sm text-start">6 g</td>
+                    <td class="text-sm text-start">9 %</td>
+                  </tr>
+                  <tr>
+                    <td class="text-sm text-start">Saturated Fat</td>
+                    <td class="text-sm text-start">3,5 g</td>
+                    <td class="text-sm text-start">17 %</td>
+                  </tr>
+                  <tr>
+                    <td class="text-sm text-start">Protein</td>
+                    <td class="text-sm text-start">1 g</td>
+                    <td class="text-sm text-start">2 %</td>
+                  </tr>
+                  <tr>
+                    <td class="text-sm text-start">Total Carbohydrate</td>
+                    <td class="text-sm text-start">17 g</td>
+                    <td class="text-sm text-start">5 %</td>
+                  </tr>
+                  <tr>
+                    <td class="text-sm text-start">Sugars</td>
+                    <td class="text-sm text-start">11 g</td>
+                    <td class="text-sm text-start">-</td>
+                  </tr>
+                  <tr>
+                    <td class="text-sm text-start">Natrium/Sodium</td>
+                    <td class="text-sm text-start">20 mg</td>
+                    <td class="text-sm text-start">1 %</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <hr class="mt-3" />
+            <p class="text-sm mt-3">Fresh mango fruits, palm oil, salt</p>
+            <hr class="mt-3" />
+            <div class="mt-6">
+              <h5 class="font-semibold text-xl text-black mt-6">The product also available in</h5>
+              <div class="flex flex-row items-center gap-1 mt-2">
+                <img src="/assets/logo/shopee.png" alt="" class="w-12 h-12" />
+                <img src="/assets/logo/tokopedia.png" alt="" class="w-12 h-12" />
+              </div>
+              <p class="text-sm">you can buy any product on our marketplace</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-15">
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="0" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="200" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="400" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="600" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="800" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+          <a href="#">
+            <div data-aos="fade-up" data-aos-delay="1000" class="group">
+              <img src="/assets/images/product-1.png" alt="..." class="w-full aspect-5/6 object-cover rounded-lg group-hover:scale-105" />
+              <h3 class="font-semibold text-lg text-black group-hover:text-[var(--red-color)] mt-4">Mango Chips</h3>
+              <p class="text-xs text-black">Keripik Mangga</p>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Netto: <b>28gr</b></span>
+              </div>
+              <div class="bg-[var(--red-color)]/20 rounded-md mt-1 px-2 w-fit">
+                <span class="text-xs/2 text-[var(--red-color)]">Ingredients: <b>Fresh Mango, Palm Oil</b></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Our Product End -->
+
+    <!-- Map Section Start -->
+    <section class="bg-white">
+      <div class="container mx-auto px-6 pt-12 pb-6 md:pt-24 md:pb-6">
+        <h1 data-aos="fade-up" class="font-bold text-black text-2xl md:text-4xl text-center">Find Pangga Near You</h1>
+        <p data-aos="fade-up" data-aos-delay="200" class="font-semibold text-black text-base md:text-lg text-center mt-6">Looking specific product location</p>
+        <div data-aos="fade-up" class="mt-15 w-full bg-gray-200 h-[500px]">
+          <iframe id="iframe-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699de0fc032a21%3A0x579c2d6b6b36def7!2sPangga%20Snack!5e0!3m2!1sen!2sid!4v1748064860136!5m2!1sen!2sid" class="w-full h-[500px] rounded-lg" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="bg-[var(--red-color)]">
+        <div class="container mx-auto px-6 py-12 md:py-24">
+          <h1 data-aos="fade-up" class="font-bold text-white text-2xl md:text-4xl text-center">Select an available location</h1>
+          <div data-aos="fade-up" data-aos-delay="200" id="locations" class="mt-6">
+            <div class="swiper h-32">
+              <!-- Additional required wrapper -->
+              <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                  <!-- Note:
+                    The data-map-src attribute contains the Google Maps embed link for each location.
+                    When a button is clicked, it will change the src of the iframe to show the selected location. 
+                  -->
+                  <button type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699de0fc032a21%3A0x579c2d6b6b36def7!2sPangga%20Snack!5e0!3m2!1sen!2sid!4v1748064860136!5m2!1sen!2sid" class="w-full bg-white rounded-full px-6 py-2 flex flex-row items-center gap-3 active:bg-white/90 cursor-pointer">
+                    <i class="fa-regular fa-user text-[var(--red-color)]"></i>
+                    <div class="text-[var(--red-color)]">
+                      <div class="font-bold text-sm text-start">Pusat</div>
+                      <div class="text-xs">Karawang</div>
+                    </div>
+                  </button>
+                </div>
+                <div class="swiper-slide">
+                  <button type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699df70afe288f%3A0x315851169ef23982!2sMie%20Ayam%20Bakso%20Mas%20Andra!5e0!3m2!1sen!2sid!4v1748064957673!5m2!1sen!2sid" class="w-full bg-white rounded-full px-6 py-2 flex flex-row items-center gap-3 active:bg-white/90 cursor-pointer">
+                    <i class="fa-regular fa-user text-[var(--red-color)]"></i>
+                    <div class="text-[var(--red-color)]">
+                      <div class="font-bold text-sm text-start">Pusat</div>
+                      <div class="text-xs">Karawang</div>
+                    </div>
+                  </button>
+                </div>
+                <div class="swiper-slide">
+                  <button type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699de0fc032a21%3A0x579c2d6b6b36def7!2sPangga%20Snack!5e0!3m2!1sen!2sid!4v1748064860136!5m2!1sen!2sid" class="w-full bg-white rounded-full px-6 py-2 flex flex-row items-center gap-3 active:bg-white/90 cursor-pointer">
+                    <i class="fa-regular fa-user text-[var(--red-color)]"></i>
+                    <div class="text-[var(--red-color)]">
+                      <div class="font-bold text-sm text-start">Pusat</div>
+                      <div class="text-xs">Karawang</div>
+                    </div>
+                  </button>
+                </div>
+                <div class="swiper-slide">
+                  <button type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699de0fc032a21%3A0x579c2d6b6b36def7!2sPangga%20Snack!5e0!3m2!1sen!2sid!4v1748064860136!5m2!1sen!2sid" class="w-full bg-white rounded-full px-6 py-2 flex flex-row items-center gap-3 active:bg-white/90 cursor-pointer">
+                    <i class="fa-regular fa-user text-[var(--red-color)]"></i>
+                    <div class="text-[var(--red-color)]">
+                      <div class="font-bold text-sm text-start">Pusat</div>
+                      <div class="text-xs">Karawang</div>
+                    </div>
+                  </button>
+                </div>
+                <div class="swiper-slide">
+                  <button type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5541470295093!2d107.27265217601551!3d-6.322140793667317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699de0fc032a21%3A0x579c2d6b6b36def7!2sPangga%20Snack!5e0!3m2!1sen!2sid!4v1748064860136!5m2!1sen!2sid" class="w-full bg-white rounded-full px-6 py-2 flex flex-row items-center gap-3 active:bg-white/90 cursor-pointer">
+                    <i class="fa-regular fa-user text-[var(--red-color)]"></i>
+                    <div class="text-[var(--red-color)]">
+                      <div class="font-bold text-sm text-start">Pusat</div>
+                      <div class="text-xs">Karawang</div>
+                    </div>
+                  </button>
+                </div>
+              </div>
+              <!-- If we need pagination -->
+
+              <!-- If we need navigation buttons -->
+              <div class="relative">
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Map Section End -->
+
+    <!-- Image Choose Favorit Product Start -->
+    <section>
+      <img src="assets/images/product-choose.png" class="w-full h-auto object-cover" />
+    </section>
+    <!-- Image Choose Favorit Product End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-white">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-8 md:gap-4">
+          <div>
+            <img src="/assets/logo/logo.png" alt="..." class="w-1/3 md:w-full h-auto object-contain" />
+          </div>
+          <div>
+            <ul class="font-semibold text-sm text-[var(--red-color)]">
+              <li><a href="#" class="hover:underline">PRODUCT</a></li>
+              <li><a href="#" class="hover:underline">PRODUCT LOCATOR</a></li>
+              <li><a href="#" class="hover:underline">ABOUT US</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-2">
+            <ul class="font-semibold text-sm text-[var(--red-color)]">
+              <li><a href="#" class="hover:underline">PRIVACY POLICY</a></li>
+              <li><a href="#" class="hover:underline">TERMS OF USE</a></li>
+              <li><a href="#" class="hover:underline">CONTACT US</a></li>
+              <li><a href="#" class="hover:underline">CAREERS</a></li>
+              <li><a href="#" class="hover:underline">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-2 text-center md:text-start">
+            <p class="font-medium text-[var(--red-color)]">Get in touch with <b>panggasnack?</b></p>
+            <small class="text-[var(--red-color)]">Sign up for news on all things Panggasnack.</small>
+            <div class="flex flex-row items-center justify-center md:justify-start mt-2">
+              <input type="email" name="email" placeholder="Enter your email" class="w-1/2 rounded-l-full bg-white h-10 pl-6 border border-[var(--red-color)]" />
+              <button type="submit" class="bg-[var(--red-color)] text-white font-semibold text-base h-10 pl-4 pr-6 hover:bg-[var(--red-color)]/80 cursor-pointer rounded-r-full">Sign Up</button>
+            </div>
+            <div class="flex flex-row itemsc-center justify-center md:justify-start gap-8 mt-8 text-[var(--red-color)] text-3xl">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!--  -->
+    <!--  -->
+    <!-- Sidebar Toggle Mobile Navigation -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const sidebar = document.getElementById("sidebar");
+        const openBtn = document.querySelector('button[data-target="sidebar"]');
+        const closeBtn = document.getElementById("btn-close-sidebar");
+
+        openBtn.addEventListener("click", function () {
+          sidebar.style.right = "0";
+        });
+
+        closeBtn.addEventListener("click", function () {
+          sidebar.style.right = "-100vw";
+        });
+      });
+    </script>
+
+    <!-- Initialize AOS -->
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true,
+      });
+    </script>
+
+    <!-- IFram Map -->
+    <script>
+      const iframe = document.getElementById("iframe-map");
+      const buttons = document.querySelectorAll("#locations .swiper-slide button");
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const src = button.getAttribute("data-map-src");
+          iframe.src = src;
+        });
+      });
+    </script>
+
+    <!-- Swiper Location Selection -->
+    <script>
+      const swiper = new Swiper("#locations .swiper", {
+        // Optional parameters
+        slidesPerView: 4,
+        spaceBetween: 30,
+        direction: "horizontal",
+        loop: true,
+        breakpoints: {
+          320: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+          },
+        },
+
+        // If we need pagination
+        pagination: {
+          el: ".swiper-pagination",
+        },
+
+        // Navigation arrows
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+  </body>
+</html>
